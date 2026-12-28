@@ -1,0 +1,167 @@
+{
+ "updated": "28 December 2026",
+ "rows": [
+  {
+   "title": "Top picks",
+   "items": [
+    {
+     "name": "O.M: Operation Mole",
+     "netflix": "82134625",
+     "where": "Netflix",
+     "date": "18 Dec 2026",
+     "kind": "Tamil film · Spy action",
+     "about": "An undercover operative gets inside a red sandalwood smuggling ring while a police officer closes in. With Dhanush, Sai Pallavi and Mammootty.",
+     "why": "The newest big Tamil film on Netflix"
+    },
+    {
+     "name": "Ray Gunn",
+     "netflix": "81756797",
+     "where": "Netflix",
+     "date": "18 Dec 2026",
+     "kind": "Film · Animated sci-fi · 1h 59m",
+     "about": "A detective works his cases in a future city where humans and aliens live side by side. Directed by Brad Bird.",
+     "why": "New science fiction"
+    },
+    {
+     "name": "Avengers: Doomsday",
+     "where": "Cinemas",
+     "date": "17 Dec 2026",
+     "kind": "Film · Marvel",
+     "about": "The new Avengers film. It opened in Indian cinemas in English, Hindi, Tamil and Telugu, and has no confirmed streaming date yet.",
+     "why": "Top pick"
+    },
+    {
+     "name": "Stuart Fails to Save the Universe",
+     "where": "JioHotstar",
+     "date": "24 Jul 2026",
+     "kind": "Series · Sci-fi comedy",
+     "about": "Stuart from the comic book store gets his own Big Bang Theory spin-off, and the multiverse is at stake.",
+     "why": "Top pick"
+    },
+    {
+     "name": "Fool Night",
+     "netflix": "81991076",
+     "where": "Netflix",
+     "date": "26 Nov 2026",
+     "kind": "Anime series · Sci-fi · 12 episodes",
+     "about": "On a far-future Earth, thick clouds have blocked out the sun.",
+     "why": "Science fiction and anime in one"
+    }
+   ]
+  },
+  {
+   "title": "New Tamil movies",
+   "items": [
+    {
+     "name": "John Doe",
+     "netflix": "83156323",
+     "where": "Netflix",
+     "date": "11 Dec 2026",
+     "kind": "Tamil film · Crime thriller",
+     "about": "A young officer tries to identify an unknown boy as a missing-child case deepens. With Arjun Das.",
+     "why": "New Tamil thriller"
+    },
+    {
+     "name": "Scene",
+     "netflix": "82685003",
+     "where": "Netflix",
+     "date": "4 Dec 2026",
+     "kind": "Tamil film · Crime comedy",
+     "about": "A police officer is pulled back in by a case that looks like one he closed years ago. With Suriya, directed by Jithu Madhavan.",
+     "why": "New Tamil comedy"
+    },
+    {
+     "name": "Sigma",
+     "netflix": "82775969",
+     "where": "Netflix",
+     "date": "30 Oct 2026",
+     "kind": "Tamil film · Heist comedy",
+     "about": "A man short of cash goes after a rival's treasure. With Sundeep Kishan, directed by Jason Sanjay.",
+     "why": "New Tamil action comedy"
+    },
+    {
+     "name": "Baththa",
+     "netflix": "83064751",
+     "where": "Netflix",
+     "date": "29 Oct 2026",
+     "kind": "Tamil film · Gangster comedy-drama",
+     "about": "A feared North Chennai don in the 1980s softens after he meets a young boy. With Vijay Sethupathi.",
+     "why": "New Tamil drama"
+    }
+   ]
+  },
+  {
+   "title": "More science fiction",
+   "items": [
+    {
+     "name": "The Boroughs",
+     "netflix": "81627130",
+     "where": "Netflix",
+     "date": "21 May 2026",
+     "kind": "Series · Sci-fi mystery",
+     "about": "One of the best-reviewed Netflix science fiction series of the year, with a 96% critics' score reported on Rotten Tomatoes.",
+     "why": "New science fiction series"
+    },
+    {
+     "name": "Quiztopia",
+     "netflix": "81679525",
+     "where": "Netflix",
+     "date": "17 Dec 2026",
+     "kind": "Japanese series · Thriller · 8 episodes",
+     "about": "A dystopian mystery thriller set in a parallel world.",
+     "why": "Released this month"
+    },
+    {
+     "name": "The Last House",
+     "netflix": "81914143",
+     "where": "Netflix",
+     "date": "7 Aug 2026",
+     "kind": "Film · Sci-fi horror · 1h 52m",
+     "about": "A family is mysteriously sealed inside their home and must survive as supplies run out. With Greta Lee and Wagner Moura.",
+     "why": "New science fiction"
+    },
+    {
+     "name": "Human Vapor",
+     "netflix": "81714240",
+     "where": "Netflix",
+     "date": "2 Jul 2026",
+     "kind": "Japanese series · Sci-fi crime · 8 episodes",
+     "about": "A Netflix original science fiction crime thriller.",
+     "why": "New science fiction series"
+    }
+   ]
+  },
+  {
+   "title": "Anime",
+   "items": [
+    {
+     "name": "One Piece: Elbaph arc",
+     "netflix": "80107103",
+     "where": "Netflix",
+     "date": "From Apr 2026",
+     "kind": "Anime series",
+     "about": "The Straw Hats reach Elbaph in the newest arc of the anime.",
+     "why": "Top pick"
+    },
+    {
+     "name": "Lego One Piece",
+     "netflix": "81969131",
+     "where": "Netflix",
+     "date": "29 Sep 2026",
+     "kind": "Animated · 2 episodes · Tamil dub",
+     "about": "A short Lego take on One Piece, announced with Tamil, Hindi and Telugu dubs.",
+     "why": "Top pick"
+    },
+    {
+     "name": "The Ribbon Hero",
+     "netflix": "81493703",
+     "where": "Netflix",
+     "date": "8 Aug 2026",
+     "kind": "Anime film · 1h 51m",
+     "about": "A Netflix original anime film.",
+     "why": "New anime"
+    }
+   ]
+  }
+ ]
+}
