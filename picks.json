@@ -1,10 +1,64 @@
 {
- "updated": "28 December 2026",
- "open": { "name": "Ray Gunn", "at": "2026-12-28T15:33:15Z" },
+ "updated": "2 January 2027",
  "rows": [
   {
    "title": "Top picks",
    "items": [
+    {
+     "name": "We Live in Nanjing",
+     "where": "Netflix",
+     "date": "31 Dec 2026",
+     "kind": "Chinese series · Sci-fi · 12 episodes",
+     "about": "A survivor in the ruined Nanjing of 2045 reaches a student in 2024 by radio, and they try to change what is coming. New episodes are still arriving.",
+     "why": "New science fiction this week",
+     "netflix": "83393989",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/2esOsLi0PMQdUXOzqa6zeJ9HK7A.jpg",
+      "x": 0.58
+     }
+    },
+    {
+     "name": "Hello Kadhal",
+     "where": "ZEE5",
+     "date": "31 Dec 2026",
+     "kind": "Tamil film · Romantic comedy · 2h 1m",
+     "about": "Two strangers talk on a bus and find they are linked to the same man. With Arya, Nikhila Vimal and Vaishnavi Chaitanya.",
+     "why": "New Tamil film this week",
+     "link": "https://www.zee5.com/movies/details/hello-kadhal/0-0-1z51126419",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/3opTYdoOqjJeofV2JIqPtpH2Dr0.jpg",
+      "x": 0.38
+     }
+    },
+    {
+     "name": "Spider-Man: Brand New Day",
+     "where": "Netflix",
+     "date": "26 Nov 2026",
+     "kind": "Film · Marvel · 2h 25m",
+     "about": "Peter Parker fights crime alone in a world that has forgotten him, until a threat no one can see appears. With Tom Holland and Zendaya.",
+     "why": "New Marvel film",
+     "netflix": "82647423",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "x": 0.8
+     }
+    },
+    {
+     "name": "Avengers: Doomsday",
+     "where": "Cinemas",
+     "date": "17 Dec 2026",
+     "kind": "Film · Marvel",
+     "about": "The new Avengers film. It opened in Indian cinemas in English, Hindi, Tamil and Telugu, and has no confirmed streaming date yet.",
+     "why": "Top pick",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "x": 0.55
+     }
+    },
     {
      "name": "O.M: Operation Mole",
      "netflix": "82134625",
@@ -31,19 +85,6 @@
       "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABX6nEkJLjUCvppvogFY5R-LAef-W_R4AVlpoLTcHmX_XvHRsOeJYrsYxdtDz35WfD-NJT5WaGrogZF7E8AuJzDH0UPztf-DGdiJSu9TaSgJd1IkOmyS2T8I45A.jpg?r=1b8",
       "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABRg6SPSxW1rsL6iAPD-P8p_0SvOIsYUVSdxUs6yPaiNs_-dJ5cS5ho5KVS9M1wxYiqgq-YCSXTglCE9084FkrMBapdwVaVv1vxpN.jpg?r=1b8",
       "x": 0.68
-     }
-    },
-    {
-     "name": "Avengers: Doomsday",
-     "where": "Cinemas",
-     "date": "17 Dec 2026",
-     "kind": "Film · Marvel",
-     "about": "The new Avengers film. It opened in Indian cinemas in English, Hindi, Tamil and Telugu, and has no confirmed streaming date yet.",
-     "why": "Top pick",
-     "art": {
-      "hero": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "card": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "x": 0.55
      }
     },
     {
@@ -77,7 +118,7 @@
    ]
   },
   {
-   "title": "New Tamil movies",
+   "title": "New in Tamil",
    "items": [
     {
      "name": "Appakutty",
@@ -122,20 +163,6 @@
      }
     },
     {
-     "name": "Jana Nayagan",
-     "where": "ZEE5",
-     "date": "21 Aug 2026",
-     "kind": "Tamil film · Action · 2h 54m",
-     "about": "A guardian protects a young woman and uncovers a conspiracy led by an international criminal. With Vijay, directed by H Vinoth.",
-     "why": "Big new Tamil action film",
-     "link": "https://www.zee5.com/movies/details/jana-nayagan/0-0-1z51027985",
-     "art": {
-      "hero": "https://image.tmdb.org/t/p/w1280/c0DSu8x8n1JQOLEniq6O4TCHE2i.jpg",
-      "card": "https://image.tmdb.org/t/p/w780/c0DSu8x8n1JQOLEniq6O4TCHE2i.jpg",
-      "x": 0.68
-     }
-    },
-    {
      "name": "John Doe",
      "netflix": "83156323",
      "where": "Netflix",
@@ -164,31 +191,17 @@
      }
     },
     {
-     "name": "Sigma",
-     "netflix": "82775969",
-     "where": "Netflix",
-     "date": "30 Oct 2026",
-     "kind": "Tamil film · Heist comedy",
-     "about": "A man short of cash goes after a rival's treasure. With Sundeep Kishan, directed by Jason Sanjay.",
-     "why": "New Tamil action comedy",
+     "name": "Mr & Mrs Office",
+     "where": "JioHotstar",
+     "date": "From 18 Nov 2026",
+     "kind": "Tamil series · Office comedy",
+     "about": "A couple work at the same company and have to hide their marriage from everyone there. New episodes on Wednesdays.",
+     "why": "New Tamil comedy series",
+     "link": "hotstar://content/1271718306",
      "art": {
-      "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABVHmPi9DhsGCfRG0rzxNQFnxO4fAk_LphIrhHRIayAnQ9WDpQHIDYbGR9LK9KTM7n_RLPxLMmuZ1643WdTBaPVlDjat188Q91V1Ut_9ONBb1A2sxgrtcyBJUzQ.jpg?r=b2b",
-      "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQxNHCB6AYAkhkdJYDsY51rBYIbWQMZteycZMFa3TbRyI7istsu11Jb8SIAfmsuG1OoTto_OQq2FHnosJS3yJhydBQQK_Emzh6La.jpg?r=b2b",
-      "x": 0.68
-     }
-    },
-    {
-     "name": "Baththa",
-     "netflix": "83064751",
-     "where": "Netflix",
-     "date": "29 Oct 2026",
-     "kind": "Tamil film · Gangster comedy-drama",
-     "about": "A feared North Chennai don in the 1980s softens after he meets a young boy. With Vijay Sethupathi.",
-     "why": "New Tamil drama",
-     "art": {
-      "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABcYq8gRm29Qdy2FZuZouzAUSMjjkVF1XUvWEqd1qgSXMqbJz4REWIDwm6tcztOCSy6t6aQw98ZdF-GNI9TOpPKUIecJK7gjxywci4qZWcLbQQBM0bn7EIl6qSw.jpg?r=e7e",
-      "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQ4p-2Gq_h7k-ENGdMwC62eJo9weTLxV0g4BAkUQJTOqyYjS1Ht0sPW4bJyJH0kKn5z5uMSBkre-c19uanhMWpDUSlZmO6lXSV5X.jpg?r=e7e",
-      "x": 0.68
+      "hero": "https://image.tmdb.org/t/p/w1280/eCNrAXKwvW4p0KHOUN6gL1f2ycG.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/eCNrAXKwvW4p0KHOUN6gL1f2ycG.jpg",
+      "x": 0.67
      }
     }
    ]
@@ -196,6 +209,48 @@
   {
    "title": "More science fiction",
    "items": [
+    {
+     "name": "3 Body Problem",
+     "where": "Netflix",
+     "date": "Season 2 on 14 Jan 2027",
+     "kind": "Series · Sci-fi",
+     "about": "Scientists uncover an alien threat that breaks the laws of physics. Season 1 is ready to watch before season 2 arrives.",
+     "why": "Catch up before season 2",
+     "netflix": "81024821",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+      "x": 0.5
+     }
+    },
+    {
+     "name": "Supergirl",
+     "where": "JioHotstar",
+     "date": "26 Nov 2026",
+     "kind": "Film · Superhero sci-fi · 1h 48m",
+     "about": "Supergirl crosses the stars with a young girl to hunt the outlaw who killed her father. With Milly Alcock and Jason Momoa.",
+     "why": "New superhero film",
+     "link": "hotstar://content/1271725797",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
+      "x": 0.5
+     }
+    },
+    {
+     "name": "Frankenstein: The Reborn Cut",
+     "where": "Netflix",
+     "date": "1 Jan 2027",
+     "kind": "Film · Gothic sci-fi",
+     "about": "A longer cut of the Guillermo del Toro film about a scientist and the creature he brings to life. With Oscar Isaac and Jacob Elordi.",
+     "why": "New this week",
+     "netflix": "82990624",
+     "art": {
+      "hero": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+      "card": "https://image.tmdb.org/t/p/w780/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+      "x": 0.5
+     }
+    },
     {
      "name": "Blade Runner 2099",
      "where": "Prime Video",
@@ -225,48 +280,6 @@
      }
     },
     {
-     "name": "Avatar: Fire and Ash",
-     "where": "JioHotstar",
-     "date": "24 Jun 2026",
-     "kind": "Film · Sci-fi · 3h 18m",
-     "about": "Jake and Neytiri's family faces the Ash People, a new tribe that fights with fire. Directed by James Cameron.",
-     "why": "New science fiction",
-     "link": "hotstar://content/1271432166",
-     "art": {
-      "hero": "https://image.tmdb.org/t/p/w1280/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-      "card": "https://image.tmdb.org/t/p/w780/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-      "x": 0.47
-     }
-    },
-    {
-     "name": "Predator: Badlands",
-     "where": "JioHotstar",
-     "date": "12 Feb 2026",
-     "kind": "Film · Sci-fi action · 1h 47m",
-     "about": "A Predator film told from the Predator's side for once. With Elle Fanning.",
-     "why": "New science fiction",
-     "link": "hotstar://content/1271435435",
-     "art": {
-      "hero": "https://image.tmdb.org/t/p/w1280/gaKFXcB5J1gz0QqYj8bWIfrPc04.jpg",
-      "card": "https://image.tmdb.org/t/p/w780/gaKFXcB5J1gz0QqYj8bWIfrPc04.jpg",
-      "x": 0.5
-     }
-    },
-    {
-     "name": "The Boroughs",
-     "netflix": "81627130",
-     "where": "Netflix",
-     "date": "21 May 2026",
-     "kind": "Series · Sci-fi mystery",
-     "about": "One of the best-reviewed Netflix science fiction series of the year, with a 96% critics' score reported on Rotten Tomatoes.",
-     "why": "New science fiction series",
-     "art": {
-      "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABSDm0AHTOB4uVn0kpiR2Kdc2bhT8jkCTZL3V2f97dBrWnZr5oJqyRrEmp_9nOw7rVOAPoegX9hvQVo_0_3Uq3Rfthcb94aDqm-QGiup8Bgs_LFnftfgkNU3HvQ.jpg?r=d6a",
-      "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABbPnSHLm7VVFzLS838N0EAH8lkHy2DasmkikThl3--fy-f1RnowC3mThfr4RlVo7M2xrkV2y8Kj7axaAzsxphVFRHSXnZO6AjsX3.jpg?r=d6a",
-      "x": 0.68
-     }
-    },
-    {
      "name": "Quiztopia",
      "netflix": "81679525",
      "where": "Netflix",
@@ -277,34 +290,6 @@
      "art": {
       "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABb-5B0S012u5f7Z_rpWXqFt_fO2OjlZ_gKLlKFAq5k91iceo0PvABlIn5U3HC12sTNuh2Z7uOJhz0Tqv7TxbGui1JZnLddFkTM1dkT3Kv0kjWn90ubXVB1Gx_A.jpg?r=a6b",
       "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABVdwZiMao4B2E_KoHbpU_ib4rj52ZIjyMzlfm07xxPQgeky-CynlzfvIsh-1dME9ROXqO9jxJbkrCIZM4CKC9j1F4uzv6NWzgPu5.jpg?r=a6b",
-      "x": 0.68
-     }
-    },
-    {
-     "name": "The Last House",
-     "netflix": "81914143",
-     "where": "Netflix",
-     "date": "7 Aug 2026",
-     "kind": "Film · Sci-fi horror · 1h 52m",
-     "about": "A family is mysteriously sealed inside their home and must survive as supplies run out. With Greta Lee and Wagner Moura.",
-     "why": "New science fiction",
-     "art": {
-      "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABWYDaXPSBI62FQLaEN4zRWXc_z_B4ygiJf_emZbFs6NbxPyFOGZYZS5PXIHIeMBzdJ4g4MJ9Rgub71leK9x1f4V7WX6tfTR3VEXioUylH_M9l0Ki1clGDRTibQ.jpg?r=4c2",
-      "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXfhI6p-YQE1wuY6fLuYuWahAyxhzFgqJp1Twt2MRVVuQ1PFxty4W9w4IHuEeK09hoXb_WH0kAQ3tjVESUS-zznBuCy-MtcgTfe2.jpg?r=4c2",
-      "x": 0.68
-     }
-    },
-    {
-     "name": "Human Vapor",
-     "netflix": "81714240",
-     "where": "Netflix",
-     "date": "2 Jul 2026",
-     "kind": "Japanese series · Sci-fi crime · 8 episodes",
-     "about": "A Netflix original science fiction crime thriller.",
-     "why": "New science fiction series",
-     "art": {
-      "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABQM947QlzGGbVrrkfDG8jxbP0C7WGA_atn5Bcise61x-XDDzT_OMjzZ5kLhfKWFlupEYnzwwTrk66PnqKuEhKKrOJ89pRvAtnHBRDlWArUKh74Mlq3z3P8apmQ.jpg?r=574",
-      "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABZpeEsBGXcdyBZmGvcy8IDTx_9A0XhAr2xxMrGI9XHA8UicLI64H27ztYeNRid1yA6t_SMPgmNbz1LuVohNov1QYGWbclc9SMSC8.jpg?r=574",
       "x": 0.68
      }
     }
@@ -328,6 +313,20 @@
      }
     },
     {
+     "name": "One Piece: Heroines",
+     "where": "Netflix",
+     "date": "11 Jul 2026",
+     "kind": "Anime special",
+     "about": "Nami goes back to a shoe shop over a badly made pair and ends up in a fashion show. A One Piece spin-off.",
+     "why": "More One Piece",
+     "netflix": "82904737",
+     "art": {
+      "hero": "https://occ-0-2219-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABbW5-V-jr1aa5cbsyxa7rZKewYHnbH7i2k_FyLIaTe8rR2fRXDtfeETbTOqueFDryF2iwP9owcth0YOz_APh7bAp61bG4BveD8aU16AvTxr4l5y18rvGLWZ43w.jpg?r=8f5",
+      "card": "https://occ-0-2219-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXHA5-hyA4V6X4VmGWpjUF1cE2vDDcy4aUXx6S09ghNJ3AjMlngHqh-fWe4OaGKBe-knjQ3PS65vygC3HWLV_dOouIPuAHWFdOiu.jpg?r=8f5",
+      "x": 0.68
+     }
+    },
+    {
      "name": "Lego One Piece",
      "netflix": "81969131",
      "where": "Netflix",
@@ -338,20 +337,6 @@
      "art": {
       "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABbZjnuaCXuHHzVVc86mP5LgfdUw0KgQA2c0ALGSu_TGNzjYZUsZc02nZqVxHk25eeojM5lBgBHUQMlYhVExTghlqcQVtg0HyOYW_4Eq1Mw6UB-JcIO8ZgBC5mQ.jpg?r=2e2",
       "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABQqzag6oO9-srut3ZhWhgaZJHxUSB0sxgexDVNMe1RjGhsYeHBlim0WaJGC1_FkDU4ahpwO7ZOomu5OafVuzswtAF9WdDiWbMz30.jpg?r=2e2",
-      "x": 0.68
-     }
-    },
-    {
-     "name": "The Ribbon Hero",
-     "netflix": "81493703",
-     "where": "Netflix",
-     "date": "8 Aug 2026",
-     "kind": "Anime film · 1h 51m",
-     "about": "A Netflix original anime film.",
-     "why": "New anime",
-     "art": {
-      "hero": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/MgXQGyNr1xbI8tJSYiMWv5kXg5g/AAAABfCONWAd5jorhG28-sh3Qk-dBsI_63-gO-kr_Paz5hhI7WIVmVzevX4JzsUd0ghL-XQyK0NtyFp1uCb6xxxck_WB6hcYp5d8AD76XQ3n-enInDZbl7pAvzHlyg.jpg?r=6bc",
-      "card": "https://occ-0-2794-2218.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABTDnRvieijciC8HLCprjFjnXcfEp0Vb_ahAD_kxz8UhmCemJZ8RFV0_YPy2N2H9erRwd0YVscrfcFXVjZZKeexbhTNXhmFDfAzj8.jpg?r=6bc",
       "x": 0.68
      }
     }
